@@ -79,6 +79,7 @@ const statsObserver = new IntersectionObserver((entries) => {
                 const hasPlus = text.includes('+');
                 const hasPercent = text.includes('%');
                 const number = parseInt(text.replace(/\D/g, ''));
+                if (Number.isNaN(number)) return;
                 
                 stat.textContent = '0' + (hasPlus ? '+' : '') + (hasPercent ? '%' : '');
                 
