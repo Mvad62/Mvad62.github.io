@@ -525,6 +525,14 @@ button {
     color: var(--color-text);
 }
 
+.project-title a {
+    transition: color var(--transition-base);
+}
+
+.project-title a:hover {
+    color: var(--color-primary-light);
+}
+
 .project-description {
     color: var(--color-text-secondary);
     margin-bottom: var(--space-md);
