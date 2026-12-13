@@ -492,6 +492,117 @@
                     </div>
                 </article>
 
+                <!-- Project: Loki + Grafana -->
+                <article class="project-card">
+                    <div class="project-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                            <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/>
+                        </svg>
+                    </div>
+                    <h3 class="project-title"><a href="https://github.com/Mvad62/loki_grafana" target="_blank" rel="noopener noreferrer">Crypto backend: Loki + Grafana</a></h3>
+                    <p class="project-description">
+                        Docker-окружение для симулятора криптовалютной активности:
+                        Python-сервис отправляет логи в Loki, а Grafana визуализирует
+                        и обновляет подготовленную панель дашборда в реальном времени.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Docker Compose</span>
+                        <span class="tech-tag">Loki</span>
+                        <span class="tech-tag">Grafana</span>
+                    </div>
+                    <div class="project-features">
+                        <div class="feature">✓ Автоматическая провизия Loki и Grafana</div>
+                        <div class="feature">✓ Дашборд с автообновлением каждые 5 секунд</div>
+                        <div class="feature">✓ Локальный запуск через Docker Compose</div>
+                    </div>
+                </article>
+
+                <!-- Project: VPS + Coolify -->
+                <article class="project-card">
+                    <div class="project-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="4" width="18" height="6" rx="2"/>
+                            <rect x="3" y="14" width="18" height="6" rx="2"/>
+                            <line x1="7" y1="7" x2="7.01" y2="7"/>
+                            <line x1="7" y1="17" x2="7.01" y2="17"/>
+                        </svg>
+                    </div>
+                    <h3 class="project-title"><a href="https://github.com/Mvad62/vps_coolify" target="_blank" rel="noopener noreferrer">Игра «Змейка» на VPS через Coolify</a></h3>
+                    <p class="project-description">
+                        Статическое веб-приложение с Docker-развёртыванием:
+                        nginx-alpine-сервис запускается через Docker Compose и готов
+                        для публикации на VPS с прокси и доменом через Coolify.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML/CSS/JS</span>
+                        <span class="tech-tag">Nginx</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">Coolify</span>
+                    </div>
+                    <div class="project-features">
+                        <div class="feature">✓ Docker-образ на базе nginx:alpine</div>
+                        <div class="feature">✓ Запуск через Docker Compose</div>
+                        <div class="feature">✓ Инструкции для публикации на VPS</div>
+                    </div>
+                </article>
+
+                <!-- Project: HH Vacancies -->
+                <article class="project-card">
+                    <div class="project-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                        </svg>
+                    </div>
+                    <h3 class="project-title"><a href="https://github.com/Mvad62/hh_vacancies" target="_blank" rel="noopener noreferrer">Аналитика вакансий hh.ru и Хабр Карьеры</a></h3>
+                    <p class="project-description">
+                        Сборщик вакансий через Playwright с фильтрацией и экспортом в Excel
+                        и PostgreSQL. Поддерживает совместный сбор с hh.ru и Хабр Карьеры
+                        в единую таблицу и сводный отчёт.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Playwright</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">openpyxl</span>
+                    </div>
+                    <div class="project-features">
+                        <div class="feature">✓ Сбор через реальный Chromium-браузер</div>
+                        <div class="feature">✓ Фильтрация вакансий с упоминанием 1С</div>
+                        <div class="feature">✓ Excel-отчёты и синхронизация PostgreSQL</div>
+                    </div>
+                </article>
+
+                <!-- Project: Binance Trade Bot -->
+                <article class="project-card">
+                    <div class="project-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                            <polyline points="17 6 23 6 23 12"/>
+                        </svg>
+                    </div>
+                    <h3 class="project-title"><a href="https://github.com/Mvad62/trade_bot" target="_blank" rel="noopener noreferrer">Binance Futures Trading Agent</a></h3>
+                    <p class="project-description">
+                        Аналитический агент для USDT-M фьючерсов Binance без реальных ордеров:
+                        формирует торговые планы, проверяет ликвидность, ведёт paper-трейдинг
+                        и запускает исторические бэктесты по данным свечей.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python 3.12</span>
+                        <span class="tech-tag">Binance API</span>
+                        <span class="tech-tag">SQLite</span>
+                        <span class="tech-tag">HTML charts</span>
+                    </div>
+                    <div class="project-features">
+                        <div class="feature">✓ Сканирование H4/15M и H1/5M</div>
+                        <div class="feature">✓ Paper-трейдинг и журнал сделок</div>
+                        <div class="feature">✓ Анализ стакана, потока и funding</div>
+                    </div>
+                </article>
+
             </div>
         </div>
     </section>
